@@ -1,0 +1,15 @@
+[package]
+name = "rictus-trainer"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "NNUE training for Rictus, built on bullet (MIT). Kept out of the engine so the engine stays dependency-free."
+
+# Pinned so a net can be reproduced from a commit hash.
+[dependencies]
+bullet_lib = { git = "https://github.com/jw1912/bullet", rev = "d8a6bee2654fa47c2ac826a5562d72287d703016", features = ["rocm"] }
+
+[workspace]
+
+[profile.release]
+opt-level = 3

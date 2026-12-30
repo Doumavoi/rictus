@@ -1,0 +1,27 @@
+[package]
+name = "rictus"
+version = "1.0.0"
+edition = "2021"
+rust-version = "1.89" # AVX-512 in src/layers.rs
+license = "GPL-3.0-or-later"
+
+[features]
+# endgame tablebases: `cargo build --release --features syzygy`, then the UCI option SyzygyPath
+syzygy = ["dep:pyrrhic-rs"]
+# settings adjustable at run time, for `rictus lab match` and `rictus lab spsa` (see src/lab.rs)
+lab = []
+# to compare two versions that make their moves in another order: equal scores are settled by the move itself, so the same search visits the same nodes
+fixed-order = []
+
+[dependencies]
+pyrrhic-rs = { version = "0.2.0", optional = true }
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+debug = false
+
+[profile.test]
+opt-level = 3

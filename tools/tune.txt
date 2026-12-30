@@ -1,0 +1,56 @@
+# The 51 numbers tuned on 2026-12-29 and 30, from the values of 1.0.0: to be tuned again on each new net (their meaning: src/par.rs).
+# Two runs, the second from the result of the first (docs/lab.md; the same command goes on after a restart):
+# rictus lab spsa tools\tune.txt 17500 14 32000+320@250 tune.out 0.003     (8 h 50 with 14 threads)
+# Another net than the embedded one: a line "base net=<file>". Then play the mean of the last ten reports against the present numbers. Within one step of a limit: widen the range.
+# NAME start min max step
+RFP_M 98 40 160 10
+RFP_I 84 0 200 20
+FUT_B 56 -100 300 25
+FUT_M 51 15 200 12
+LMP_B 262 100 800 40
+LMP_M 28 10 300 12
+SEQ_M 7 0 60 4
+SEC_M 86 30 300 12
+NMP_B 321 100 500 30
+NMP_S 27 10 60 4
+NMP_E 41 0 150 12
+LMR_B 92 0 200 15
+LMR_DV 219 150 400 12
+LMR_H 188 50 500 25
+LMR_PV 109 0 250 25
+LMR_IMP 89 0 250 25
+LMR_CUT 104 0 300 25
+HB_L 51670 5000 70000 3500
+HB_O 6125 0 20000 1500
+HB_MAX 3302 800 6000 300
+HM_P 128 30 200 12
+CONT1 90 30 250 15
+CONT2 85 0 250 20
+EVH 85 20 250 12
+PCB 161 20 300 20
+TTH 52 0 250 25
+SE_M 161 50 400 25
+SE_D 5 3 10 0.8
+ASP 14 8 50 3
+ASP_G 37 20 150 10
+TT_R 4 1 10 1
+TT_A 7 1 20 2
+SPC 318 50 500 40
+SPC_D 4 1 8 0.8
+SE_TD 3 1 6 0.6
+SECK 132 30 400 25
+COR_C 98 0 200 15
+SE_DBL 11 2 100 5
+HPR 4905 500 10000 600
+MAT 25 0 60 4
+QSW 154 40 600 30
+LMR_ML 85 0 300 25
+COR_P 58 30 150 10
+COR_N 85 30 150 10
+NTH 7122 0 20000 1000
+LMR_BC 52 10 120 10
+DR_W 810 150 1000 80
+NMP_M 37 -20 120 8
+SE_R 45 25 65 4
+RFP_H 70 0 150 10
+THR 126 0 300 25
