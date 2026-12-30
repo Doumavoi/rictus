@@ -24,11 +24,13 @@
 ## Tests
 
 ```
-cargo test --release                            # perft, hashing, exchanges, search and network
-python tools/fuzz.py target/release/rictus 60   # a minute of random commands, positions and clocks (needs python-chess)
-rictus bench 13                                 # number of nodes at a fixed depth: must not change when only the speed does
+cargo test --release                            # rules, search, network
+python tools/fuzz.py target/release/rictus 60   # random commands for a minute
+rictus bench 13                                 # nodes of a fixed search
 rictus perft 6                                  # move generator
 ```
+
+`bench` must give the same number when only the speed changes. `fuzz.py` needs python-chess; it sends random commands, positions and clocks.
 
 `tools/sprt.ps1` plays a new build against an old one with [fastchess](https://github.com/Disservin/fastchess), `tools/gauntlet.ps1` plays engines of known strength.
 fastchess and the opening book live outside the repository, in `$env:RICTUS_TOOLS` (default: a `chess-tools` folder next to the repository).
@@ -40,7 +42,7 @@ fastchess and the opening book live outside the repository, in `$env:RICTUS_TOOL
 | `src/main.rs` | the UCI protocol and the command line |
 | `src/board.rs`, `src/bitboard.rs`, `src/movegen.rs`, `src/zobrist.rs` | positions, attack tables, moves, hash keys |
 | `src/search.rs`, `src/tt.rs` | the search and the clock, the table shared by the threads |
-| `src/par.rs` | every number of the search, in one place |
+| `src/par.rs` | the settings of the search, in one place |
 | `src/nnue.rs` | the network: `(4 king zones x 768 -> 1024) x 2 -> 8`, mirrored so that the king is always on the same half, SCReLU, 16-bit whole numbers |
 | `src/tb.rs` | endgame tables |
 | `src/datagen.rs`, `src/pack.rs` | games of the engine against itself (`rictus datagen`), then one shuffled training file (`rictus pack`) |

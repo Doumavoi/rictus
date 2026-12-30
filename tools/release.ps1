@@ -44,5 +44,5 @@ foreach ($p in @(@($plain, 'x86-64'), @($fast, 'x86-64-avx2'))) {
     if ($said -notmatch ' 0 failed') { throw "fuzzing failed on $($p[0])" }
     Copy-Item $p[0] "$Out\rictus-$version-windows-$($p[1]).exe" -Force
 }
-Copy-Item LICENSE, LICENSE-THIRD-PARTY.txt $Out -Force
+Copy-Item LICENSE, THIRD-PARTY.txt $Out -Force
 "Rictus $version, commit $(git rev-parse --short HEAD), bench 13 = $($nodes[0]): $((Resolve-Path $Out).Path)"

@@ -69,4 +69,4 @@ No code, data or evaluation from another chess engine is used. The published tec
 
 ## License
 
-[GPL-3.0-or-later](LICENSE). Copyright (C) 2026 Doumavoi. Libraries inside the released programs: [`LICENSE-THIRD-PARTY.txt`](LICENSE-THIRD-PARTY.txt).
+[GPL-3.0-or-later](LICENSE). Copyright (C) 2026 Doumavoi. Libraries inside the released programs: [`THIRD-PARTY.txt`](THIRD-PARTY.txt).
