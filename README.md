@@ -23,7 +23,7 @@ This is an estimate (+/- 30 at least, less sure with four) from 2,000 games agai
 
 ## Download
 
-For Windows 10 or later, 64-bit, on the [releases page](https://github.com/Doumavoi/rictus/releases) (the first ones arrive on 31 December 2026). Two programs:
+For Windows 10 or later, 64-bit, on the [releases page](https://github.com/Doumavoi/rictus/releases). Two programs:
 
 - the one named `avx2` is faster, and runs on nearly every computer (Intel Core since 2013, AMD Ryzen);
 - the other runs on any 64-bit processor.
